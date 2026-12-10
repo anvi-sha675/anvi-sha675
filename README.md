@@ -6,10 +6,15 @@
 <h1 align="center">Hi, I'm Anvesha 👋</h1>
 
 <h3 align="center">
-  Computer Science Undergraduate | AI & Full-Stack Developer | Open Source Contributor
-  <br />
-  ECWoC'26 Rank 13 | Google Cloud Study Jams 2025–26 | 9.59/10 CGPA
+  Computer Science Undergraduate | Software Development | AI & Full-Stack Development | Open Source Contributor
 </h3>
+<p align="center">
+  McKinsey Forward | SheCodes Scholar | IBM AI Builders Challenge
+  <br/>
+  TBI Full Stack Intern | IBM SkillsBuild AI Intern
+  <br/>
+  ECWoC'26 Rank 13 | Google Cloud Study Jams 2025–26 | 660+ DSA Problems Solved | 9.59/10 CGPA
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=1200&lines=AI+%26+Full-Stack+Developer;Software+Development+%7C+Machine+Learning+%7C+Generative+AI;C%2B%2B+%7C+JavaScript+%7C+Python+%7C+Problem+Solving;Building+Intelligent+and+Scalable+Applications;Exploring+LLMs%2C+Cloud+and+Automation;660%2B+DSA+Problems+Solved;Always+Learning%2C+Building+and+Growing" alt="Typing Animation" />
@@ -368,6 +373,9 @@ Cloud-based computer vision application for automated image analysis and intelli
 - ☁️ **Google Cloud Study Jams 2025–26:** Successfully completed the Google Cloud learning program.
 - ☁️ **AWS Certified Cloud Practitioner:** Earned foundational cloud certification covering AWS cloud concepts and services.
 - 🤖 **Oracle Cloud Infrastructure AI Foundations:** Certified in foundational AI concepts and Oracle Cloud AI technologies.
+- 🏢 **McKinsey Forward Program** — Professional development and problem-solving.
+- 👩‍💻 **SheCodes Scholar** — Recognition through the SheCodes learning community.
+- 🤖 **IBM AI Builders Challenge** — Participant.
 
 ---
 
