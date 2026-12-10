@@ -38,6 +38,34 @@ I enjoy transforming ideas into practical solutions through clean code, thoughtf
 
 ---
 
+
+## 💼 Professional Experience
+
+### 🚀 AI-Assisted Full Stack Development Intern
+**Technology Business Incubator (TBI), Graphic Era University**  
+`June 2026 – August 2026`
+
+- Contributed to the development of full-stack web applications using React.js, Node.js, Express.js, and MongoDB.
+- Worked on backend services, REST API integration, and database connectivity.
+- Implemented application features involving authentication, input validation, and error handling.
+- Performed API testing, debugging, and analysis of application logs and responses.
+- Collaborated in an Agile development environment throughout the development lifecycle.
+
+**Technologies:** `React.js` `Node.js` `Express.js` `MongoDB` `REST APIs` `JavaScript`
+
+### 🤖 AI Intern — IBM SkillsBuild
+**Edunet Foundation | AICTE | IBM SkillsBuild**  
+`May 2026 – June 2026`
+
+- Explored Artificial Intelligence and Machine Learning concepts through structured, hands-on learning.
+- Worked with Python-based AI applications and introductory machine learning workflows.
+- Gained exposure to Large Language Models (LLMs), AI-powered solutions, and data processing concepts.
+- Practiced testing, debugging, and understanding AI application workflows.
+
+**Technologies & Areas:** `Python` `Artificial Intelligence` `Machine Learning` `LLMs` `Data Processing`
+
+---
+
 ## 🎯 Core Focus Areas
 
 - 🤖 **AI & Intelligent Systems:** Exploring Artificial Intelligence, Machine Learning, Generative AI, LLMs, and data-driven applications.
