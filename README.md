@@ -255,7 +255,7 @@ Secure AI-powered journaling platform built for the **Build a Secure Personal Ge
 Full-stack collaboration platform for project management, real-time communication, video meetings, and remote teamwork with integrated real-time and video communication capabilities.
 
 **Tech Stack**  
-`React` `Vite` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Socket.IO` `Stream SDK` `WebRTC` `JWT`
+`React` `Vite` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Stream Chat API` `Stream Video SDK` `JWT`
 
 **Key Features**  
 `Project Management` `Real-Time Chat` `Video Meetings` `Team Collaboration` `Real-Time Communication`
@@ -270,10 +270,10 @@ Full-stack collaboration platform for project management, real-time communicatio
 AI-driven agricultural advisory system delivering personalized, data-informed insights and recommendations by combining modern full-stack technologies with Gemini-powered intelligence.
 
 **Tech Stack**  
-`React` `Node.js` `Express.js` `MongoDB` `Gemini API` `REST API` `AI`
+`React` `Vite` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Gemini API` `Weather API` `JWT` `Google OAuth`
 
 **Key Features**  
-`AI Advisory` `Smart Recommendations` `Data-Driven Insights` `Personalized Assistance`
+`Smart Recommendations` `Data-Driven Insights` `Personalized Assistance` `AI Agricultural Advisory` `Weather Integration` `JWT Authentication` `Google OAuth` `RBAC`
 
 </td>
 </tr>
@@ -319,7 +319,7 @@ Machine-learning-powered cybersecurity platform for threat detection, classifica
 AI-powered system assistant designed for intelligent navigation, task automation, contextual assistance, and productivity optimization.
 
 **Tech Stack**  
-`Python` `AI` `LLM` `Automation` `NLP`
+`Python` `SpeechRecognition` `Edge TTS` `Automation` `NLP`
 
 **Key Features**  
 `AI Assistance` `Task Automation` `Intelligent Navigation` `Contextual Intelligence` `Productivity Optimization`
