@@ -296,6 +296,38 @@ AI-powered learning assistant supporting text, voice, and image-based interactio
 
 <td width="50%">
 
+### 🏥 Intelligent Healthcare Assistant
+**AI-Powered Healthcare Information Assistant**
+
+LLM-powered healthcare assistant that uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from documents and generate context-aware healthcare responses.
+
+**Tech Stack**  
+`Python` `Flask` `LangChain` `Pinecone` `Sentence Transformers` `OpenAI` `Google GenAI` `PyPDF`
+
+**Key Features**  
+`RAG Pipeline` `Semantic Search` `Vector Database` `Document Processing` `PDF Support` `LLM Integration`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 📊 Customer Segmentation
+**Machine Learning-Based Customer Analytics**
+
+Machine-learning project that applies K-Means clustering to identify customer segments using demographic and rating-based features, supported by clustering evaluation and data visualization techniques.
+
+**Tech Stack**  
+`Python` `NumPy` `Pandas` `Scikit-learn` `Matplotlib`
+
+**Key Features**  
+`K-Means Clustering` `Elbow Method` `WCSS Analysis` `Silhouette Score` `PCA Visualization` `Cluster Analysis`
+
+</td>
+
+<td width="50%">
+
 ### 🛡️ CyberThreat Vision
 **AI-Powered Cybersecurity Intelligence**
 
